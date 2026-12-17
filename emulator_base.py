@@ -32,7 +32,7 @@ class EmulatorWindow(QWidget):
         layout.addLayout(self.form)
 
     # MQTT
-        self.handlers = {}                          # topic -> function to call
+        self.handlers = {}                          # topic to function to call
         self.bridge = _Bridge()
         self.bridge.message.connect(self.dispatch)  # dispatch runs on the GUI thread
         self.agent = MqttAgent(device)

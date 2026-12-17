@@ -5,6 +5,8 @@ BROKER_HOST = "broker.hivemq.com"
 BROKER_PORT = 1883
 KEEPALIVE_S = 60
 
+#DB
+DB_FILE = "parking.db"
 # Topics 
 TOPIC_ROOT = "mei_parking/lot"
 
